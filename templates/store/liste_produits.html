@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Store - Produits</title>
+</head>
+<body>
+    <h1>Liste des produits</h1>
+    {% for produit in produits %}
+        <div>
+            <p>{{ produit.nom }} - {{ produit.prix }} €</p>
+            <small>Catégorie : {{ produit.categorie.nom }}</small>
+        </div>
+    {% empty %}
+        <p>Aucun produit disponible.</p>
+    {% endfor %}
+</body>
+</html>

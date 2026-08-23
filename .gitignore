@@ -1,0 +1,14 @@
+# Environnement virtuel
+.env/
+venv/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Base de données locale
+db.sqlite3
+
+# Fichiers système
+.DS_Store
+Thumbs.db

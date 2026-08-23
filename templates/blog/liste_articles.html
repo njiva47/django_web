@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog - Articles</title>
+</head>
+<body>
+    <h1>Liste des articles</h1>
+    {% for article in articles %}
+        <div>
+            <h2>{{ article.titre }}</h2>
+            <p>{{ article.contenu }}</p>
+            <small>Publié le {{ article.date_publication }}</small>
+        </div>
+        <hr>
+    {% empty %}
+        <p>Aucun article pour le moment.</p>
+    {% endfor %}
+</body>
+</html>
